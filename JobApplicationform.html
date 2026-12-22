@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf0f6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        form {
+            background-color: white;
+            width: 70%;
+            margin: auto;
+            padding: 25px;
+            border: 1px solid #ccc;
+        }
+
+        fieldset {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid gray;
+        }
+
+        legend {
+            color: darkblue;
+            font-weight: bold;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 95%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #aaa;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            width: 150px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            padding: 12px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Job Application Form</h1>
+
+    <p>Apply for your dream job and become a part of our team.</p>
+
+    <hr>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email Address:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter your phone number">
+
+            <label>Date of Birth:</label>
+            <input type="date">
+
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+
+            <label>Address:</label>
+            <textarea rows="3" placeholder="Enter your address"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Job Information</legend>
+
+            <label>Position Applied For:</label>
+            <select>
+                <option>Select Position</option>
+                <option>Web Developer</option>
+                <option>Software Engineer</option>
+                <option>Graphic Designer</option>
+                <option>Data Analyst</option>
+                <option>IT Support</option>
+            </select>
+
+            <label>Employment Type:</label>
+            <select>
+                <option>Select Employment Type</option>
+                <option>Full Time</option>
+                <option>Part Time</option>
+                <option>Internship</option>
+            </select>
+
+            <label>Expected Salary:</label>
+            <input type="number" placeholder="Enter expected salary">
+
+            <label>Available Joining Date:</label>
+            <input type="date">
+        </fieldset>
+
+        <fieldset>
+            <legend>Education Information</legend>
+
+            <label>Highest Qualification:</label>
+            <select>
+                <option>Select Qualification</option>
+                <option>Matric</option>
+                <option>Intermediate</option>
+                <option>Bachelor's Degree</option>
+                <option>Master's Degree</option>
+            </select>
+
+            <label>Institute Name:</label>
+            <input type="text" placeholder="Enter institute name">
+
+            <label>Passing Year:</label>
+            <input type="number" placeholder="Enter passing year">
+
+            <label>Skills:</label>
+            <input type="text" placeholder="HTML, CSS, JavaScript etc.">
+        </fieldset>
+
+        <fieldset>
+            <legend>Work Experience</legend>
+
+            <label>Do you have any experience?</label>
+            <input type="radio" name="experience"> Yes
+            <input type="radio" name="experience"> No
+
+            <label>Previous Company Name:</label>
+            <input type="text" placeholder="Enter company name">
+
+            <label>Experience Details:</label>
+            <textarea rows="4" placeholder="Describe your experience"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Resume and Cover Letter</legend>
+
+            <label>Upload Your Resume:</label>
+            <input type="file" accept=".pdf,.doc,.docx">
+
+            <label>Upload Cover Letter:</label>
+            <input type="file" accept=".pdf,.doc,.docx">
+
+            <label>Why Should We Hire You?</label>
+            <textarea rows="5" placeholder="Write your cover letter or introduction"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Reference Information</legend>
+
+            <label>Reference Name:</label>
+            <input type="text" placeholder="Enter reference name">
+
+            <label>Reference Email:</label>
+            <input type="email" placeholder="Enter reference email">
+
+            <label>Reference Contact:</label>
+            <input type="tel" placeholder="Enter reference phone number">
+
+            <label>Relationship:</label>
+            <input type="text" placeholder="e.g. Teacher, Manager">
+        </fieldset>
+
+        <fieldset>
+            <legend>Declaration</legend>
+
+            <input type="checkbox" required>
+            I confirm that the information provided is correct.
+        </fieldset>
+
+        <p>
+            <input type="submit" value="Submit Application">
+            <input type="reset" value="Reset Form">
+        </p>
+
+    </form>
+
+    <footer>
+        <p>Copyright &copy; 2026 Job Application Portal</p>
+        <p>Thank You for Applying!</p>
+    </footer>
+
+</body>
+</html>

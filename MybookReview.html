@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Review Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #263238;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #37474f;
+            text-align: center;
+            padding: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc80;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 25px auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #263238;
+        }
+
+        .intro {
+            margin-bottom: 25px;
+        }
+
+        .book-container {
+            text-align: center;
+        }
+
+        .book {
+            display: inline-block;
+            vertical-align: top;
+            width: 230px;
+            min-height: 540px;
+            background-color: white;
+            margin: 12px;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .book img {
+            width: 150px;
+            height: 220px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+            padding: 5px;
+            background-color: white;
+        }
+
+        .image-fallback {
+            width: 150px;
+            height: 220px;
+            margin: auto;
+            background-color: #37474f;
+            color: white;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 12px;
+            font-weight: bold;
+        }
+
+        .book h3 {
+            color: #263238;
+            margin: 10px 0;
+        }
+
+        .book p {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .rating {
+            color: #e69500;
+            font-weight: bold;
+        }
+
+        .review {
+            background-color: white;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .review form {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #263238;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            margin-right: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #455a64;
+        }
+
+        .benefits {
+            background-color: white;
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 8px;
+        }
+
+        .benefits ul {
+            padding-left: 25px;
+        }
+
+        footer {
+            background-color: #263238;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Book Review Website</h1>
+        <p>Discover Books and Share Your Reviews</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#books">Books</a>
+        <a href="#review">Write a Review</a>
+        <a href="#benefits">Benefits</a>
+    </nav>
+
+    <div class="container" id="home">
+
+        <section class="intro">
+            <h2>Welcome to My Book Review Page</h2>
+
+            <p>
+                Welcome to my book review website. Here you can
+                explore popular books, read their descriptions,
+                check ratings and share your opinions about books.
+            </p>
+        </section>
+
+        <section id="books">
+
+            <h2>Popular Books</h2>
+
+            <div class="book-container">
+
+                <!-- Book 1 -->
+                <div class="book">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400"
+                        alt="The Alchemist book image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="image-fallback">
+                        The Alchemist
+                    </div>
+
+                    <h3>The Alchemist</h3>
+
+                    <p><strong>Author:</strong> Paulo Coelho</p>
+                    <p><strong>Category:</strong> Fiction / Adventure</p>
+                    <p><strong>Published:</strong> 1988</p>
+
+                    <p>
+                        A young shepherd travels in search of treasure
+                        and discovers the importance of following
+                        his dreams.
+                    </p>
+
+                    <p class="rating">Rating: ★★★★★</p>
+
+                    <p><strong>Review:</strong> An inspiring story
+                    about dreams and life.</p>
+
+                </div>
+
+                <!-- Book 2 -->
+                <div class="book">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400"
+                        alt="Atomic Habits book image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="image-fallback">
+                        Atomic Habits
+                    </div>
+
+                    <h3>Atomic Habits</h3>
+
+                    <p><strong>Author:</strong> James Clear</p>
+                    <p><strong>Category:</strong> Self-Help</p>
+                    <p><strong>Published:</strong> 2018</p>
+
+                    <p>
+                        This book explains how small daily habits
+                        can create positive changes in our lives.
+                    </p>
+
+                    <p class="rating">Rating: ★★★★★</p>
+
+                    <p><strong>Review:</strong> A useful book
+                    for building better habits.</p>
+
+                </div>
+
+                <!-- Book 3 -->
+                <div class="book">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400"
+                        alt="Rich Dad Poor Dad book image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="image-fallback">
+                        Rich Dad Poor Dad
+                    </div>
+
+                    <h3>Rich Dad Poor Dad</h3>
+
+                    <p><strong>Author:</strong> Robert T. Kiyosaki</p>
+                    <p><strong>Category:</strong> Personal Finance</p>
+                    <p><strong>Published:</strong> 1997</p>
+
+                    <p>
+                        This book discusses financial education,
+                        money management and different ways
+                        of thinking about money.
+                    </p>
+
+                    <p class="rating">Rating: ★★★★☆</p>
+
+                    <p><strong>Review:</strong> Interesting ideas
+                    about financial education.</p>
+
+                </div>
+
+                <!-- Book 4 -->
+                <div class="book">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=400"
+                        alt="Think and Grow Rich book image"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="image-fallback">
+                        Think and Grow Rich
+                    </div>
+
+                    <h3>Think and Grow Rich</h3>
+
+                    <p><strong>Author:</strong> Napoleon Hill</p>
+                    <p><strong>Category:</strong> Personal Development</p>
+                    <p><strong>Published:</strong> 1937</p>
+
+                    <p>
+                        This book focuses on goal setting,
+                        positive thinking and personal success.
+                    </p>
+
+                    <p class="rating">Rating: ★★★★★</p>
+
+                    <p><strong>Review:</strong> A motivational
+                    book about achieving goals.</p>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Review Form -->
+        <section class="review" id="review">
+
+            <h2>Write Your Own Review</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Your Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required>
+
+                <label for="book">Select Book:</label>
+
+                <select id="book" name="book" required>
+                    <option value="">Choose a Book</option>
+                    <option>The Alchemist</option>
+                    <option>Atomic Habits</option>
+                    <option>Rich Dad Poor Dad</option>
+                    <option>Think and Grow Rich</option>
+                </select>
+
+                <label for="rating">Your Rating:</label>
+
+                <select id="rating" name="rating" required>
+                    <option value="">Select Rating</option>
+                    <option>★★★★★ - Excellent</option>
+                    <option>★★★★ - Very Good</option>
+                    <option>★★★ - Good</option>
+                    <option>★★ - Average</option>
+                    <option>★ - Poor</option>
+                </select>
+
+                <label for="comment">Your Review:</label>
+
+                <textarea
+                    id="comment"
+                    name="comment"
+                    rows="5"
+                    placeholder="Write your review here..."
+                    required></textarea>
+
+                <button type="submit">Submit Review</button>
+                <button type="reset">Reset Form</button>
+
+            </form>
+
+        </section>
+
+        <!-- Benefits -->
+        <section class="benefits" id="benefits">
+
+            <h2>Benefits of Reading Books</h2>
+
+            <ul>
+                <li>Improves knowledge and learning.</li>
+                <li>Develops vocabulary and communication skills.</li>
+                <li>Improves creativity and imagination.</li>
+                <li>Helps develop critical thinking.</li>
+                <li>Provides new ideas and information.</li>
+            </ul>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 My Book Review Website. All Rights Reserved.</p>
+        <p>Designed by Muhammad Danyal</p>
+    </footer>
+
+</body>
+</html>
